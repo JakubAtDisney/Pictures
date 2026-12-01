@@ -223,3 +223,14 @@ function searchPosts() {
         }
     });
 }
+
+document.querySelectorAll('.memory-grid:not(.large-collection) .memory-media img').forEach(img => {
+    const applyRatio = () => {
+        if (img.naturalWidth && img.naturalHeight) {
+            const ratio = img.naturalWidth / img.naturalHeight;
+            img.parentElement.style.flex = `${ratio} 1 0%`;
+        }
+    };
+    if (img.complete) applyRatio();
+    else img.addEventListener('load', applyRatio);
+});

@@ -960,3 +960,21 @@ footer {
         font-size: 1.3rem;
     }
 }
+
+.memory-grid:not(.large-collection) {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.memory-grid:not(.large-collection) .memory-media {
+    flex: 1 1 0%;
+    min-width: 0;
+}
+
+.memory-grid:not(.large-collection) img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
